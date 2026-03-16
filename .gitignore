@@ -1,0 +1,6 @@
+
+cat <<EOF > .gitignore
+securecrt_import.txt
+*.done
+__pycache__/
+EOF
